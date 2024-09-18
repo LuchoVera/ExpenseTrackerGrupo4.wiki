@@ -16,3 +16,92 @@ Trello Board: [Project Management Tool](https://trello.com/invite/b/66e77cdfc391
 
 ## Project UML
 ![image](https://github.com/user-attachments/assets/ad60b7ed-80ff-47d6-9522-3d5f079b225f)
+
+API ENDPOINTS
+
+User Endpoints
+
+1. POST /api/auth/register
+Registers a new user.
+Request body: { "name": "string", "email": "string", "password": "string" }
+
+2. POST /api/auth/login
+Authenticates a user and returns a JWT token.
+Request body: { "email": "string", "password": "string" }
+Response:  { "token": "string" }
+
+3. PUT /api/user/profile
+Updates user profile details.
+Request body: { "name": "string", "email": "string", "password": "string" }
+
+4. POST /api/auth/password-reset
+Send an email to reset the user's password.
+Request body: { "email": "string" }
+
+
+Expense Endpoints
+
+1. POST /api/expenses
+Creates a new expense.
+Request body: { "amount": 100.0, "description": "string", "category": "string", "date": "yyyy-mm-dd" }
+
+2. GET /api/expenses
+Retrieves all expenses for the user with optional filtering (by date, category).
+Query params: ?startDate=yyyy-mm-dd&endDate=yyyy-mm-dd&category=string
+
+3. GET /api/expenses/{id}
+Retrieves a single expense by its ID.
+
+4. PUT /api/expenses/{id}
+Updates a specific expense.
+Request body: { "amount": 100.0, "description": "string", "category": "string", "date": "yyyy-mm-dd" }
+
+5. DELETE /api/expenses/{id}
+Deletes an expense.
+
+
+
+Income Endpoints
+1. POST /api/income
+Add a new income.
+Request body: { "amount": 1000.0, "source": "string", "date": "yyyy-mm-dd" }
+
+2. GET /api/incomes
+Retrieves all expenses for the user with optional filtering (by date, source).
+Query params: {startDate=yyyy-mm-dd&endDate=yyyy-mm-dd&source=string}
+
+3. GET /api/income/{id}
+Retrieves a single income record by ID.
+
+4. PUT /api/income/{id}
+Updates an income record.
+Request body: { "amount": 1000.0, "source": "string", "date": "yyyy-mm-dd" }
+
+5. DELETE /api/income/{id}
+Deletes an income record.
+
+
+Budget Endpoints
+1. POST /api/budget
+Set a monthly budget.
+Request body: { "budgetAmount": 1000.0, "month": "yyyy-mm" }
+
+2. GET /api/budget
+Get the current month's budget and track expenses against it.
+
+3. PUT /api/budget/{id}
+Updates a Budget
+
+Goals Endpoints
+
+1. POST /api/goals 
+Create a savings goal. Request body: { "goalAmount": 5000.0, "deadline": "yyyy-mm-dd" }
+
+2. GET /api/goals
+Retrieve savings goals and track progress
+
+3. DELETE /api/goals/{id}
+Deletes a goal.
+
+4. PUT /api/goals/{id}
+Updates a goal. Request body: { "goalAmount": 5000.0, "deadline": "yyyy-mm-dd" }
