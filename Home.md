@@ -126,13 +126,17 @@ Updates a Budget
 ## Goals Endpoints
 
 1. POST `/api/goals `
+
 Create a savings goal. Request body: `{ "goalAmount": 5000.0, "deadline": "yyyy-mm-dd" }`
 
 2. GET `/api/goals`
+
 Retrieve savings goals and track progress
 
 3. DELETE `/api/goals/{id}`
+
 Deletes a goal.
 
 4. PUT `/api/goals/{id}`
+
 Updates a goal. Request body: `{ "goalAmount": 5000.0, "deadline": "yyyy-mm-dd" }`
