@@ -15,7 +15,7 @@ Plan & Endpoints: [Expense Tracking API](https://docs.google.com/document/d/1OsF
 Trello Board: [Project Management Tool](https://trello.com/invite/b/66e77cdfc39162ab7768b37b/ATTI993eb8348cefe276fbe57d8d044218c162BF556A/progra-6-expense-tracker-api)
 
 ## Project UML
-![image](https://github.com/user-attachments/assets/ad60b7ed-80ff-47d6-9522-3d5f079b225f)
+![ExpenseTrackerGroup4](https://github.com/user-attachments/assets/5e3c94e7-7dd6-4d03-8828-e8d810a5db25)
 
 # API ENDPOINTS
 
